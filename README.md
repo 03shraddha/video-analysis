@@ -1,10 +1,10 @@
+<table align="right"><tr><td><img width="400" src="docs/demo.gif" alt="Capture agent skips dark, blurry and still frames before any AI call"><br><sub>Only the capture agent, on drawn test frames. <code>frames.py</code><br>is a demo helper.</sub></td></tr></table>
+
 # Dumping Watch
 
 Illegal dumping detector for public spaces. Camera watches an alley, AI analyzes every frame, and fires an evidence email the moment someone dumps trash. Built for India - reads MH/KA/DL plates, understands Hindi/Marathi audio.
 
-![Capture agent skips dark, blurry and still frames before any AI call](docs/demo.gif)
-
-*Only the capture agent, on drawn test frames. `frames.py` is a demo helper.*
+<br clear="right">
 
 ## Pipeline
 
